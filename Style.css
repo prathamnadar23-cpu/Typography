@@ -1,0 +1,21 @@
+body{
+    background-color:#F8EFE7;
+    text-align:center;
+}
+hr{
+    border-color:#A07153;
+    border-width:2px;
+}
+H2{
+    color:#B86A34
+}
+mark{
+    background-color:yellow;
+}
+blockquote{
+    border-left:5px solid chocolate;
+    padding:10px;
+    margin:10px;
+    text-align:left;
+    display:inline-block;
+}
